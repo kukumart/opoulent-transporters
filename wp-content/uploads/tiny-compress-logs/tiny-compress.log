@@ -1,0 +1,189 @@
+[2026-03-20 17:50:40] [DEBUG] remote post {"image_id":"174"}
+[2026-03-20 17:50:49] [DEBUG] remote post {"image_id":177}
+[2026-03-20 17:50:55] [DEBUG] compress on upload {"image_id":174}
+[2026-03-20 17:50:55] [DEBUG] compress {"image_id":174,"name":"ballast-scaled.png"}
+[2026-03-20 17:50:59] [DEBUG] compress on upload {"image_id":177}
+[2026-03-20 17:50:59] [DEBUG] compress {"image_id":177,"name":"Faw-tipper-at-quarry.jpeg"}
+[2026-03-20 17:50:59] [DEBUG] compress size {"image_id":177,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-tipper-at-quarry-300x225.jpeg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":21505,"mimetype":"image\/jpeg"}
+[2026-03-20 17:51:07] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":177}
+[2026-03-20 17:51:07] [DEBUG] compress size {"image_id":177,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-tipper-at-quarry-600x522.jpeg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":77422,"mimetype":"image\/jpeg"}
+[2026-03-20 17:51:10] [DEBUG] remote post {"image_id":174}
+[2026-03-20 17:51:18] [DEBUG] compress success {"size":"woocommerce_single","image_id":177}
+[2026-03-20 17:51:18] [DEBUG] compress size {"image_id":177,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-tipper-at-quarry-100x100.jpeg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":4194,"mimetype":"image\/jpeg"}
+[2026-03-20 17:51:19] [DEBUG] compress on upload {"image_id":174}
+[2026-03-20 17:51:19] [DEBUG] compress {"image_id":174,"name":"ballast-scaled.png"}
+[2026-03-20 17:51:19] [DEBUG] compress size {"image_id":174,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/ballast-scaled-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":57112,"mimetype":"image\/png"}
+[2026-03-20 17:51:24] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":177}
+[2026-03-20 17:51:27] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":174}
+[2026-03-20 17:51:27] [DEBUG] compress size {"image_id":174,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/ballast-scaled-600x327.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":155204,"mimetype":"image\/png"}
+[2026-03-20 17:51:34] [DEBUG] remote post {"image_id":172}
+[2026-03-20 17:51:39] [DEBUG] compress success {"size":"woocommerce_single","image_id":174}
+[2026-03-20 17:51:39] [DEBUG] compress size {"image_id":174,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/ballast-scaled-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":9505,"mimetype":"image\/png"}
+[2026-03-20 17:51:44] [DEBUG] remote post {"image_id":117}
+[2026-03-20 17:51:46] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":174}
+[2026-03-20 17:52:36] [DEBUG] remote post {"image_id":104}
+[2026-03-20 17:52:46] [DEBUG] compress on upload {"image_id":117}
+[2026-03-20 17:52:46] [DEBUG] compress {"image_id":117,"name":"kdw-229.jpg"}
+[2026-03-20 17:52:46] [DEBUG] compress size {"image_id":117,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/kdw-229-300x225.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":18624,"mimetype":"image\/jpeg"}
+[2026-03-20 17:52:56] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":117}
+[2026-03-20 17:52:56] [DEBUG] compress size {"image_id":117,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/kdw-229-600x496.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":59227,"mimetype":"image\/jpeg"}
+[2026-03-20 17:52:58] [DEBUG] remote post {"image_id":103}
+[2026-03-20 17:53:06] [DEBUG] compress success {"size":"woocommerce_single","image_id":117}
+[2026-03-20 17:53:06] [DEBUG] compress size {"image_id":117,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/kdw-229-100x100.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":3897,"mimetype":"image\/jpeg"}
+[2026-03-20 17:53:12] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":117}
+[2026-03-20 17:53:28] [DEBUG] remote post {"image_id":101}
+[2026-03-20 17:53:46] [DEBUG] remote post {"image_id":99}
+[2026-03-20 17:53:48] [DEBUG] compress on upload {"image_id":103}
+[2026-03-20 17:53:48] [DEBUG] compress {"image_id":103,"name":"Isuzu20opulence-remove-background.com_.png"}
+[2026-03-20 17:53:48] [DEBUG] compress size {"image_id":103,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu20opulence-remove-background.com_-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":35556,"mimetype":"image\/png"}
+[2026-03-20 17:53:56] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":103}
+[2026-03-20 17:53:56] [DEBUG] compress size {"image_id":103,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu20opulence-remove-background.com_-600x281.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":174782,"mimetype":"image\/png"}
+[2026-03-20 17:54:05] [DEBUG] compress success {"size":"woocommerce_single","image_id":103}
+[2026-03-20 17:54:05] [DEBUG] compress size {"image_id":103,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu20opulence-remove-background.com_-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":7210,"mimetype":"image\/png"}
+[2026-03-20 17:54:12] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":103}
+[2026-03-20 17:54:12] [DEBUG] remote post {"image_id":97}
+[2026-03-20 17:54:28] [DEBUG] remote post {"image_id":92}
+[2026-03-20 17:54:37] [DEBUG] compress on upload {"image_id":99}
+[2026-03-20 17:54:37] [DEBUG] compress {"image_id":99,"name":"Isuzu-227-1.png"}
+[2026-03-20 17:54:37] [DEBUG] compress size {"image_id":99,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu-227-1-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":29037,"mimetype":"image\/png"}
+[2026-03-20 17:54:44] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":99}
+[2026-03-20 17:54:44] [DEBUG] compress size {"image_id":99,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu-227-1-600x416.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":194399,"mimetype":"image\/png"}
+[2026-03-20 17:54:53] [DEBUG] remote post {"image_id":91}
+[2026-03-20 17:54:53] [DEBUG] compress success {"size":"woocommerce_single","image_id":99}
+[2026-03-20 17:54:53] [DEBUG] compress size {"image_id":99,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu-227-1-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":7143,"mimetype":"image\/png"}
+[2026-03-20 17:54:59] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":99}
+[2026-03-20 17:55:11] [DEBUG] compress on upload {"image_id":97}
+[2026-03-20 17:55:11] [DEBUG] compress {"image_id":97,"name":"Isuzu-229.png"}
+[2026-03-20 17:55:11] [DEBUG] compress size {"image_id":97,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu-229-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":40106,"mimetype":"image\/png"}
+[2026-03-20 17:55:20] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":97}
+[2026-03-20 17:55:20] [DEBUG] compress size {"image_id":97,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu-229-600x674.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":146602,"mimetype":"image\/png"}
+[2026-03-20 17:55:30] [DEBUG] compress success {"size":"woocommerce_single","image_id":97}
+[2026-03-20 17:55:30] [DEBUG] compress size {"image_id":97,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu-229-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":7769,"mimetype":"image\/png"}
+[2026-03-20 17:55:37] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":97}
+[2026-03-20 17:55:45] [DEBUG] remote post {"image_id":83}
+[2026-03-20 17:55:58] [DEBUG] remote post {"image_id":81}
+[2026-03-20 17:56:25] [DEBUG] remote post {"image_id":46}
+[2026-03-20 17:56:47] [DEBUG] remote post {"image_id":"174"}
+[2026-03-20 17:57:04] [DEBUG] compress on upload {"image_id":174}
+[2026-03-20 17:57:04] [DEBUG] compress {"image_id":174,"name":"ballast-scaled.png"}
+[2026-03-20 17:57:48] [DEBUG] remote post {"image_id":177}
+[2026-03-20 17:57:57] [DEBUG] compress on upload {"image_id":177}
+[2026-03-20 17:57:57] [DEBUG] compress {"image_id":177,"name":"Faw-tipper-at-quarry.jpeg"}
+[2026-03-20 17:57:57] [DEBUG] compress size {"image_id":177,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-tipper-at-quarry-300x300.jpeg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":26714,"mimetype":"image\/jpeg"}
+[2026-03-20 17:58:00] [DEBUG] remote post {"image_id":174}
+[2026-03-20 17:58:05] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":177}
+[2026-03-20 17:58:05] [DEBUG] compress size {"image_id":177,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-tipper-at-quarry-600x522.jpeg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":77422,"mimetype":"image\/jpeg"}
+[2026-03-20 17:58:15] [DEBUG] compress success {"size":"woocommerce_single","image_id":177}
+[2026-03-20 17:58:22] [DEBUG] remote post {"image_id":172}
+[2026-03-20 17:58:42] [DEBUG] remote post {"image_id":177}
+[2026-03-20 17:58:58] [DEBUG] compress on upload {"image_id":172}
+[2026-03-20 17:58:58] [DEBUG] compress {"image_id":172,"name":"river-sand-1-scaled.png"}
+[2026-03-20 17:58:58] [DEBUG] compress size {"image_id":172,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/river-sand-1-scaled-300x300.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":70366,"mimetype":"image\/png"}
+[2026-03-20 17:59:01] [DEBUG] remote post {"image_id":174}
+[2026-03-20 17:59:06] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":172}
+[2026-03-20 17:59:06] [DEBUG] compress size {"image_id":172,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/river-sand-1-scaled-600x327.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":148953,"mimetype":"image\/png"}
+[2026-03-20 17:59:13] [DEBUG] remote post {"image_id":172}
+[2026-03-20 17:59:21] [DEBUG] compress success {"size":"woocommerce_single","image_id":172}
+[2026-03-20 17:59:21] [DEBUG] compress size {"image_id":172,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/river-sand-1-scaled-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":9848,"mimetype":"image\/png"}
+[2026-03-20 17:59:26] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":172}
+[2026-03-20 17:59:28] [DEBUG] remote post {"image_id":117}
+[2026-03-20 17:59:38] [DEBUG] compress on upload {"image_id":174}
+[2026-03-20 17:59:38] [DEBUG] compress {"image_id":174,"name":"ballast-scaled.png"}
+[2026-03-20 17:59:38] [DEBUG] compress size {"image_id":174,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/ballast-scaled-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":57112,"mimetype":"image\/png"}
+[2026-03-20 17:59:44] [DEBUG] remote post {"image_id":104}
+[2026-03-20 17:59:45] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":174}
+[2026-03-20 17:59:45] [DEBUG] compress size {"image_id":174,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/ballast-scaled-600x327.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":155204,"mimetype":"image\/png"}
+[2026-03-20 17:59:56] [DEBUG] compress success {"size":"woocommerce_single","image_id":174}
+[2026-03-20 17:59:56] [DEBUG] compress size {"image_id":174,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/ballast-scaled-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":9505,"mimetype":"image\/png"}
+[2026-03-20 18:00:02] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":174}
+[2026-03-20 18:00:04] [DEBUG] remote post {"image_id":103}
+[2026-03-20 18:00:15] [DEBUG] compress on upload {"image_id":172}
+[2026-03-20 18:00:15] [DEBUG] compress {"image_id":172,"name":"river-sand-1-scaled.png"}
+[2026-03-20 18:00:15] [DEBUG] compress size {"image_id":172,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/river-sand-1-scaled-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":56301,"mimetype":"image\/png"}
+[2026-03-20 18:00:26] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":172}
+[2026-03-20 18:00:34] [DEBUG] remote post {"image_id":101}
+[2026-03-20 18:00:58] [DEBUG] remote post {"image_id":99}
+[2026-03-20 18:01:01] [DEBUG] compress on upload {"image_id":103}
+[2026-03-20 18:01:01] [DEBUG] compress {"image_id":103,"name":"Isuzu20opulence-remove-background.com_.png"}
+[2026-03-20 18:01:01] [DEBUG] compress size {"image_id":103,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu20opulence-remove-background.com_-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":35556,"mimetype":"image\/png"}
+[2026-03-20 18:01:09] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":103}
+[2026-03-20 18:01:09] [DEBUG] compress size {"image_id":103,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu20opulence-remove-background.com_-600x281.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":174782,"mimetype":"image\/png"}
+[2026-03-20 18:01:17] [DEBUG] remote post {"image_id":97}
+[2026-03-20 18:01:26] [DEBUG] compress success {"size":"woocommerce_single","image_id":103}
+[2026-03-20 18:01:26] [DEBUG] compress size {"image_id":103,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Isuzu20opulence-remove-background.com_-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":7210,"mimetype":"image\/png"}
+[2026-03-20 18:01:35] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":103}
+[2026-03-20 18:01:45] [DEBUG] remote post {"image_id":92}
+[2026-03-20 18:03:13] [DEBUG] compress on upload {"image_id":101}
+[2026-03-20 18:03:13] [DEBUG] compress {"image_id":101,"name":"isuzu-kdw-126-.png"}
+[2026-03-20 18:03:13] [DEBUG] compress size {"image_id":101,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/isuzu-kdw-126--300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":37076,"mimetype":"image\/png"}
+[2026-03-20 18:03:21] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":101}
+[2026-03-20 18:03:22] [DEBUG] compress size {"image_id":101,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/isuzu-kdw-126--600x531.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":290629,"mimetype":"image\/png"}
+[2026-03-20 18:03:32] [DEBUG] remote post {"image_id":91}
+[2026-03-20 18:03:32] [DEBUG] compress success {"size":"woocommerce_single","image_id":101}
+[2026-03-20 18:03:32] [DEBUG] compress size {"image_id":101,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/isuzu-kdw-126--100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":7842,"mimetype":"image\/png"}
+[2026-03-20 18:03:38] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":101}
+[2026-03-20 18:03:43] [DEBUG] remote post {"image_id":83}
+[2026-03-20 18:03:54] [DEBUG] remote post {"image_id":81}
+[2026-03-20 18:04:17] [DEBUG] compress on upload {"image_id":92}
+[2026-03-20 18:04:17] [DEBUG] compress {"image_id":92,"name":"Faw-kdw-509-bg-1.png"}
+[2026-03-20 18:04:17] [DEBUG] compress size {"image_id":92,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-kdw-509-bg-1-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":43169,"mimetype":"image\/png"}
+[2026-03-20 18:04:18] [DEBUG] remote post {"image_id":46}
+[2026-03-20 18:04:25] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":92}
+[2026-03-20 18:04:25] [DEBUG] compress size {"image_id":92,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-kdw-509-bg-1-600x741.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":176719,"mimetype":"image\/png"}
+[2026-03-20 18:04:37] [DEBUG] compress success {"size":"woocommerce_single","image_id":92}
+[2026-03-20 18:04:38] [DEBUG] compress size {"image_id":92,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Faw-kdw-509-bg-1-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":8729,"mimetype":"image\/png"}
+[2026-03-20 18:04:45] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":92}
+[2026-03-20 18:05:30] [DEBUG] compress on upload {"image_id":46}
+[2026-03-20 18:05:30] [DEBUG] compress {"image_id":46,"name":null}
+[2026-03-20 18:05:33] [DEBUG] compress on upload {"image_id":91}
+[2026-03-20 18:05:33] [DEBUG] compress {"image_id":91,"name":"faw-prime-mover.jpg"}
+[2026-03-20 18:05:33] [DEBUG] compress size {"image_id":91,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/faw-prime-mover-300x225.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":6290,"mimetype":"image\/jpeg"}
+[2026-03-20 18:05:40] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":91}
+[2026-03-20 18:05:40] [DEBUG] compress size {"image_id":91,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/faw-prime-mover-600x450.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":18728,"mimetype":"image\/jpeg"}
+[2026-03-20 18:05:49] [DEBUG] compress success {"size":"woocommerce_single","image_id":91}
+[2026-03-20 18:05:49] [DEBUG] compress size {"image_id":91,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/faw-prime-mover-100x100.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":1995,"mimetype":"image\/jpeg"}
+[2026-03-20 18:05:55] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":91}
+[2026-03-21 03:25:39] [DEBUG] remote post {"image_id":216}
+[2026-03-21 03:25:48] [DEBUG] compress on upload {"image_id":216}
+[2026-03-21 03:25:48] [DEBUG] compress {"image_id":216,"name":"placeholder.png"}
+[2026-03-21 03:25:48] [DEBUG] compress size {"image_id":216,"size":0,"resize":{"method":"fit","width":2048,"height":2048},"preserve":[],"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":6146,"mimetype":"image\/png"}
+[2026-03-21 03:25:54] [DEBUG] compress success {"size":0,"image_id":216}
+[2026-03-21 03:25:54] [DEBUG] compress size {"image_id":216,"size":"thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-150x150.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":1018,"mimetype":"image\/png"}
+[2026-03-21 03:25:59] [DEBUG] compress success {"size":"thumbnail","image_id":216}
+[2026-03-21 03:25:59] [DEBUG] compress size {"image_id":216,"size":"medium","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-300x200.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":1677,"mimetype":"image\/png"}
+[2026-03-21 03:26:07] [DEBUG] compress success {"size":"medium","image_id":216}
+[2026-03-21 03:26:07] [DEBUG] compress size {"image_id":216,"size":"medium_large","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-768x512.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":4535,"mimetype":"image\/png"}
+[2026-03-21 03:26:14] [DEBUG] compress success {"size":"medium_large","image_id":216}
+[2026-03-21 03:26:14] [DEBUG] compress size {"image_id":216,"size":"large","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-1024x683.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":5472,"mimetype":"image\/png"}
+[2026-03-21 03:26:21] [DEBUG] compress success {"size":"large","image_id":216}
+[2026-03-21 03:26:21] [DEBUG] compress size {"image_id":216,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-300x225.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":1692,"mimetype":"image\/png"}
+[2026-03-21 03:26:28] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":216}
+[2026-03-21 03:26:28] [DEBUG] compress size {"image_id":216,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-600x400.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":3558,"mimetype":"image\/png"}
+[2026-03-21 03:26:34] [DEBUG] compress success {"size":"woocommerce_single","image_id":216}
+[2026-03-21 03:26:34] [DEBUG] compress size {"image_id":216,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/placeholder-100x100.png","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":710,"mimetype":"image\/png"}
+[2026-03-21 03:26:40] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":216}
+[2026-03-22 01:04:43] [DEBUG] remote post {"image_id":292}
+[2026-03-22 01:04:46] [DEBUG] remote post {"image_id":293}
+[2026-03-22 01:04:48] [DEBUG] compress on upload {"image_id":293}
+[2026-03-22 01:04:48] [DEBUG] compress {"image_id":293,"name":null}
+[2026-03-22 01:04:54] [DEBUG] compress on upload {"image_id":292}
+[2026-03-22 01:04:54] [DEBUG] compress {"image_id":292,"name":"Article-img_3-13122021-1.jpg"}
+[2026-03-22 01:04:54] [DEBUG] compress size {"image_id":292,"size":0,"resize":{"method":"fit","width":2048,"height":2048},"preserve":[],"convert":["image\/avif","image\/webp"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":2879,"mimetype":"image\/jpeg"}
+[2026-03-22 01:04:59] [DEBUG] compress success {"size":0,"image_id":292}
+[2026-03-22 01:04:59] [DEBUG] compress size {"image_id":292,"size":"thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-150x150.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":595,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:02] [DEBUG] compress success {"size":"thumbnail","image_id":292}
+[2026-03-22 01:05:02] [DEBUG] compress size {"image_id":292,"size":"medium","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-300x145.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":725,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:05] [DEBUG] compress success {"size":"medium","image_id":292}
+[2026-03-22 01:05:05] [DEBUG] compress size {"image_id":292,"size":"medium_large","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-768x371.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":2459,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:09] [DEBUG] compress success {"size":"medium_large","image_id":292}
+[2026-03-22 01:05:09] [DEBUG] compress size {"image_id":292,"size":"large","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-1024x495.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":3874,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:12] [DEBUG] compress success {"size":"large","image_id":292}
+[2026-03-22 01:05:12] [DEBUG] compress size {"image_id":292,"size":"woocommerce_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-300x225.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":968,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:16] [DEBUG] compress success {"size":"woocommerce_thumbnail","image_id":292}
+[2026-03-22 01:05:16] [DEBUG] compress size {"image_id":292,"size":"woocommerce_single","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-600x290.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":1717,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:19] [DEBUG] compress success {"size":"woocommerce_single","image_id":292}
+[2026-03-22 01:05:19] [DEBUG] compress size {"image_id":292,"size":"woocommerce_gallery_thumbnail","resize":false,"preserve":false,"convert":["image\/avif"],"modified":false,"filename":"C:\\Users\\HP\\Local Sites\\opulence-travels\\app\\public\/wp-content\/uploads\/2026\/03\/Article-img_3-13122021-1-100x100.jpg","is_duplicate":false,"exists":true,"has_been_compressed":false,"filesize":454,"mimetype":"image\/jpeg"}
+[2026-03-22 01:05:22] [DEBUG] compress success {"size":"woocommerce_gallery_thumbnail","image_id":292}
+[2026-03-22 03:21:55] [DEBUG] remote post {"image_id":311}
+[2026-03-22 03:22:08] [DEBUG] compress on upload {"image_id":311}
+[2026-03-22 03:22:08] [DEBUG] compress {"image_id":311,"name":null}
